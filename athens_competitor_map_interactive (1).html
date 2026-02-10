@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html>
+<head>
+    
+    <meta http-equiv="content-type" content="text/html; charset=UTF-8" />
+    
+        <script>
+            L_NO_TOUCH = false;
+            L_DISABLE_3D = false;
+        </script>
+    
+    <style>html, body {width: 100%;height: 100%;margin: 0;padding: 0;}</style>
+    <style>#map {position:absolute;top:0;bottom:0;right:0;left:0;}</style>
+    <script src="https://cdn.jsdelivr.net/npm/leaflet@1.6.0/dist/leaflet.js"></script>
+    <script src="https://code.jquery.com/jquery-1.12.4.min.js"></script>
+    <script src="https://maxcdn.bootstrapcdn.com/bootstrap/3.2.0/js/bootstrap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.js"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/leaflet@1.6.0/dist/leaflet.css"/>
+    <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.2.0/css/bootstrap.min.css"/>
+    <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.2.0/css/bootstrap-theme.min.css"/>
+    <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/font-awesome/4.6.3/css/font-awesome.min.css"/>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/python-visualization/folium/folium/templates/leaflet.awesome.rotate.min.css"/>
+    
+            <meta name="viewport" content="width=device-width,
+                initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+            <style>
+                #map_29318f434650848a45cc84256ab939eb {
+                    position: relative;
+                    width: 100.0%;
+                    height: 100.0%;
+                    left: 0.0%;
+                    top: 0.0%;
+                }
+            </style>
+        
+</head>
+<body>
+    
+    
+<div style="position: fixed; bottom: 30px; left: 30px; z-index: 9999;
+background: white; padding: 10px 12px; border: 1px solid #ccc; border-radius: 8px;
+font-size: 13px;">
+<b>Legend</b><br>
+<span style="color: orange;">●</span> Renovation<br>
+<span style="color: green;">●</span> New Build<br>
+<span style="color: blue;">●</span> Greek New Build<br>
+<span style="color: purple;">●</span> Israeli (type unknown)<br>
+<span style="color: cadetblue;">●</span> Greek (type unknown)<br>
+<span style="color: gray;">●</span> Existing / Old Building<br>
+</div>
+    
+            <div class="folium-map" id="map_29318f434650848a45cc84256ab939eb" ></div>
+        
+</body>
+<script>
+    
+    
+            var map_29318f434650848a45cc84256ab939eb = L.map(
+                "map_29318f434650848a45cc84256ab939eb",
+                {
+                    center: [37.98417, 23.72806],
+                    crs: L.CRS.EPSG3857,
+                    zoom: 12,
+                    zoomControl: true,
+                    preferCanvas: false,
+                }
+            );
+
+            
+
+        
+    
+            var tile_layer_fe821d67dde5a59d5857443e774d2188 = L.tileLayer(
+                "https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png",
+                {"attribution": "Data by \u0026copy; \u003ca href=\"http://openstreetmap.org\"\u003eOpenStreetMap\u003c/a\u003e, under \u003ca href=\"http://www.openstreetmap.org/copyright\"\u003eODbL\u003c/a\u003e.", "detectRetina": false, "maxNativeZoom": 18, "maxZoom": 18, "minZoom": 0, "noWrap": false, "opacity": 1, "subdomains": "abc", "tms": false}
+            ).addTo(map_29318f434650848a45cc84256ab939eb);
+        
+    
+            var circle_marker_af6c63e2fec5c0a11f2fdfbce22b21ad = L.circleMarker(
+                [37.9912, 23.7202],
+                {"bubblingMouseEvents": true, "color": "orange", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "orange", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(map_29318f434650848a45cc84256ab939eb);
+        
+    
+        var popup_194be485083656f7647a206c89d8c3cb = L.popup({"maxWidth": 340});
+
+        
+            var html_edce90bd3e4ec08e3f13c931bbcfb925 = $(`<div id="html_edce90bd3e4ec08e3f13c931bbcfb925" style="width: 100.0%; height: 100.0%;">     <b>Beta Estate — Acharnon 135</b><br>     <b>Category:</b> Renovation<br>     <b>Neighborhood:</b> Attiki<br><br>     <b>Studio:</b> €136 600 | €3 554/m²<br>     <b>1BR:</b> €153 000 | €3 673/m²<br>     </div>`)[0];
+            popup_194be485083656f7647a206c89d8c3cb.setContent(html_edce90bd3e4ec08e3f13c931bbcfb925);
+        
+
+        circle_marker_af6c63e2fec5c0a11f2fdfbce22b21ad.bindPopup(popup_194be485083656f7647a206c89d8c3cb)
+        ;
+
+        
+    
+    
+            var circle_marker_37702e753110ece0ea719b33adedcb5d = L.circleMarker(
+                [38.017, 23.683],
+                {"bubblingMouseEvents": true, "color": "orange", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "orange", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(map_29318f434650848a45cc84256ab939eb);
+        
+    
+        var popup_f41955d920f4c6480239de01a37b1790 = L.popup({"maxWidth": 340});
+
+        
+            var html_225bc3df1413f3d82ad167aee4011d01 = $(`<div id="html_225bc3df1413f3d82ad167aee4011d01" style="width: 100.0%; height: 100.0%;">     <b>Beta Estate — Peristeri</b><br>     <b>Category:</b> Renovation<br>     <b>Neighborhood:</b> Peristeri<br><br>     <b>Studio:</b> €96 900 | €3 824/m²<br>     <b>1BR:</b> €134 100 | €2 340/m²<br>     </div>`)[0];
+            popup_f41955d920f4c6480239de01a37b1790.setContent(html_225bc3df1413f3d82ad167aee4011d01);
+        
+
+        circle_marker_37702e753110ece0ea719b33adedcb5d.bindPopup(popup_f41955d920f4c6480239de01a37b1790)
+        ;
+
+        
+    
+    
+            var circle_marker_f8ebb1b653b74a8dba267eeca35f219a = L.circleMarker(
+                [37.980595835530295, 23.72023223123021],
+                {"bubblingMouseEvents": true, "color": "gray", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "gray", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(map_29318f434650848a45cc84256ab939eb);
+        
+    
+        var popup_123d2ed50a95cb8576d890cbd6e0e95a = L.popup({"maxWidth": 340});
+
+        
+            var html_8b32d2e8beb04776529fda53f406e07b = $(`<div id="html_8b32d2e8beb04776529fda53f406e07b" style="width: 100.0%; height: 100.0%;">     <b>CF Company — Edessis 28 (Votanikos) – Apartment</b><br>     <b>Category:</b> Existing / Old Building<br>     <b>Neighborhood:</b> Votanikos<br><br>     <b>Studio:</b> €210 000 | —<br>     <b>1BR:</b> €210 000 | —<br>     </div>`)[0];
+            popup_123d2ed50a95cb8576d890cbd6e0e95a.setContent(html_8b32d2e8beb04776529fda53f406e07b);
+        
+
+        circle_marker_f8ebb1b653b74a8dba267eeca35f219a.bindPopup(popup_123d2ed50a95cb8576d890cbd6e0e95a)
+        ;
+
+        
+    
+    
+            var circle_marker_a38e784e8a7088ebe6400269aa2da9dd = L.circleMarker(
+                [37.9776, 23.7106],
+                {"bubblingMouseEvents": true, "color": "gray", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "gray", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(map_29318f434650848a45cc84256ab939eb);
+        
+    
+        var popup_e69ad136dc657aa27758e77dfc693889 = L.popup({"maxWidth": 340});
+
+        
+            var html_abe807cd4388b62625b76f9be5c19c47 = $(`<div id="html_abe807cd4388b62625b76f9be5c19c47" style="width: 100.0%; height: 100.0%;">     <b>CF Company — Vamoklou 1 (Gazi) – Apartment</b><br>     <b>Category:</b> Existing / Old Building<br>     <b>Neighborhood:</b> Gazi<br><br>     <b>Studio:</b> €190 000 | €4 222/m²<br>     <b>1BR:</b> €190 000 | €4 222/m²<br>     </div>`)[0];
+            popup_e69ad136dc657aa27758e77dfc693889.setContent(html_abe807cd4388b62625b76f9be5c19c47);
+        
+
+        circle_marker_a38e784e8a7088ebe6400269aa2da9dd.bindPopup(popup_e69ad136dc657aa27758e77dfc693889)
+        ;
+
+        
+    
+    
+            var circle_marker_597ea0818d95313e7073d4daef2da975 = L.circleMarker(
+                [37.98485727798798, 23.73431132687116],
+                {"bubblingMouseEvents": true, "color": "gray", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "gray", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(map_29318f434650848a45cc84256ab939eb);
+        
+    
+        var popup_6cd55a56de3f58e72efe42902f0a2797 = L.popup({"maxWidth": 340});
+
+        
+            var html_89cc792202edae3291656649ae8b06a0 = $(`<div id="html_89cc792202edae3291656649ae8b06a0" style="width: 100.0%; height: 100.0%;">     <b>Greka Developments — 3S Athens</b><br>     <b>Category:</b> Existing / Old Building<br>     <b>Neighborhood:</b> Tritis Septemvriou<br><br>     <b>Studio:</b> €250 000 | €10 000/m²<br>     <b>1BR:</b> €265 000 | €6 795/m²<br>     </div>`)[0];
+            popup_6cd55a56de3f58e72efe42902f0a2797.setContent(html_89cc792202edae3291656649ae8b06a0);
+        
+
+        circle_marker_597ea0818d95313e7073d4daef2da975.bindPopup(popup_6cd55a56de3f58e72efe42902f0a2797)
+        ;
+
+        
+    
+    
+            var circle_marker_acc9041e1d9f763a11b7609ec63466d4 = L.circleMarker(
+                [37.9939409012438, 23.724929393715907],
+                {"bubblingMouseEvents": true, "color": "gray", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "gray", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(map_29318f434650848a45cc84256ab939eb);
+        
+    
+        var popup_000baf2bd8160e5c3af294b0b3c10a5c = L.popup({"maxWidth": 340});
+
+        
+            var html_5d67be5dcddddba8647a878cc4c10752 = $(`<div id="html_5d67be5dcddddba8647a878cc4c10752" style="width: 100.0%; height: 100.0%;">     <b>Greka Developments — T18 Residences</b><br>     <b>Category:</b> Existing / Old Building<br>     <b>Neighborhood:</b> T18 area (to confirm)<br><br>     <b>Studio:</b> €200 000 | €6 452/m²<br>     <b>1BR:</b> €240 000 | €5 581/m²<br>     </div>`)[0];
+            popup_000baf2bd8160e5c3af294b0b3c10a5c.setContent(html_5d67be5dcddddba8647a878cc4c10752);
+        
+
+        circle_marker_acc9041e1d9f763a11b7609ec63466d4.bindPopup(popup_000baf2bd8160e5c3af294b0b3c10a5c)
+        ;
+
+        
+    
+</script>
+</html>
